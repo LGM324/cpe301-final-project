@@ -45,4 +45,5 @@ clears ERROR.
 
 ## Demo video
 
-<여기에 영상 링크>
+[Watch on Google Drive](https://drive.google.com/file/d/1ZdH3UJ4WQIMgeC4bNKHVfDdeLA5eSoRV/view?usp=drivesdk)
+(also committed here as [`CPE301_FinalProject_Demo.mov`](CPE301_FinalProject_Demo.mov))
